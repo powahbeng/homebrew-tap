@@ -1,6 +1,7 @@
 # Homebrew tap
 
 ```sh
+brew trust --cask powahbeng/tap/crate
 brew install --cask powahbeng/tap/crate
 ```
 

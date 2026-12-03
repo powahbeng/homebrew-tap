@@ -1,6 +1,6 @@
 cask "crate" do
-  version "0.1.0"
-  sha256 "cc1fe4da2f59e5c25ef83bf1fe5797227aac522eb71fa4d936ca7e58773e797b"
+  version "0.1.1"
+  sha256 "59d0a9a75d1a24c639864848fcfa372e9e3ea8af327746653eba860b14511ec4"
 
   url "https://github.com/powahbeng/crate/releases/download/v#{version}/Crate_#{version}_aarch64.dmg"
   name "Crate"
@@ -15,7 +15,7 @@ cask "crate" do
   zap trash: "~/Library/Application Support/app.crate.desktop"
 
   caveats <<~EOS
-    Crate is not signed by Apple yet. If macOS will not open it, run:
-      xattr -dr com.apple.quarantine /Applications/Crate.app
+    Crate is not signed by Apple yet. The first time it is blocked, open
+    System Settings > Privacy & Security and click "Open Anyway" next to Crate.
   EOS
 end
